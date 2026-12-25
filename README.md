@@ -2,7 +2,7 @@
 
 A Streamlit app that takes raw online-shop orders from cleaning to dashboard.
 
-**[Open the live app](https://YOUR-APP.streamlit.app)** · **[Landing page](https://YOUR-USERNAME.github.io/shopeasy-sales-analysis/)**
+**[Open the live app](https://shopeasy-sales-analysis.streamlit.app/)** · **[Landing page](https://YOUR-USERNAME.github.io/shopeasy-sales-analysis/)**
 
 ## Features
 - Data cleaning: duplicates, spellings, dates and missing values
