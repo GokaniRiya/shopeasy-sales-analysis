@@ -1,0 +1,11 @@
+ID,Description,Source type,Publisher,Access,Personal data,Licence / terms
+S01,"Annual Report 2025 of Illustrative Corp, downloaded from its official investor relations website",Annual report,Illustrative Corp,Free download,No,Copyright applies; cite the report
+S02,"Quarterly earnings report (Q3 2025) of Illustrative Corp, on its investor relations page",Earnings report,Illustrative Corp,Free download,No,Copyright applies; cite the report
+S03,"Investor presentation of Illustrative Corp, published for shareholders",Investor presentation,Illustrative Corp,Free download,No,Summarised metrics; cite the source
+S04,Retail trade statistics dataset on a government open-data portal,Open government data,Government of India portal,Free download,No,Open licence; attribution required
+S05,Retail sales practice dataset on Kaggle,Public practice dataset,Kaggle user,Free download,No,Licence CC BY 4.0; attribution required; not company data
+S06,"Customer names, mobile numbers and e-mail addresses exported from a company database and sent by a friend who works there",Internal customer database,Illustrative Corp (internal),Shared informally,Yes,No permission given
+S07,Employee salary spreadsheet found on an online forum,Leaked employee records,Unknown,Forum post,Yes,Leaked; not authorised
+S08,Monthly sales report marked INTERNAL USE ONLY,Internal sales report,Illustrative Corp (internal),Shared by a colleague,No,Internal; no permission to publish
+S09,File of customer payment card details found on an unsecured server,Payment card records,Unknown,Unsecured server,Yes,Highly sensitive; unauthorised
+S10,Social media post claiming the company's revenue doubled last year,Unverified social media post,Anonymous user,Public post,No,No evidence given; unverified

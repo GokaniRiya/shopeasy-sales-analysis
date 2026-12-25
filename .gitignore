@@ -1,0 +1,7 @@
+__pycache__/
+03_Charts/
+01_cleaned_orders.csv
+02_Analysis*.xlsx
+BCS_Practical_*/
+*.zip
+.ipynb_checkpoints/

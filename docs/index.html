@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShopEasy Sales Analysis</title>
+<style>
+  :root { --bg:#faf9f6; --ink:#1c1b19; --muted:#6d6a63; --line:#e6e2da; --accent:#1f6f5c; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink); font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif; }
+  main { max-width:880px; margin:0 auto; padding:0 24px; }
+  header { padding:96px 0 64px; }
+  h1 { font:500 clamp(2.2rem,6vw,3.6rem)/1.1 Georgia,serif; letter-spacing:-.02em; }
+  header p { color:var(--muted); font-size:1.15rem; max-width:520px; margin:20px 0 32px; }
+  .btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none;
+         padding:13px 28px; border-radius:999px; font-weight:600; }
+  .btn:hover { filter:brightness(1.12); }
+  .stats, .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); }
+  .stats { border-block:1px solid var(--line); padding:28px 0; gap:24px; }
+  .stats b { display:block; font:500 2rem Georgia,serif; }
+  .stats span, .grid p { color:var(--muted); }
+  .grid { gap:40px; padding:64px 0; }
+  h2 { font-size:1rem; margin-bottom:6px; }
+  footer { border-top:1px solid var(--line); padding:28px 0 48px; color:var(--muted); font-size:.9rem; }
+  footer a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>ShopEasy<br>Sales Analysis</h1>
+    <p>From messy order data to clear answers: what sells, where, and when.</p>
+    <a class="btn" id="open" href="https://YOUR-APP.streamlit.app">Open the app &rarr;</a>
+  </header>
+  <section class="stats">
+    <div><b>55</b><span>completed orders</span></div>
+    <div><b>&#8377;6.4 lakh</b><span>revenue, Jan to Apr 2026</span></div>
+    <div><b>22.7%</b><span>profit margin</span></div>
+  </section>
+  <section class="grid">
+    <div><h2>Clean data</h2><p>Duplicates, spellings, dates and blanks handled step by step.</p></div>
+    <div><h2>Interactive dashboard</h2><p>KPI cards, hover-ready charts and a city selector.</p></div>
+    <div><h2>Responsible analysis</h2><p>Source checks, licences and proper citation.</p></div>
+  </section>
+  <footer>Synthetic practice data &middot; Built with Python and Streamlit &middot;
+    <a href="https://github.com/YOUR-USERNAME/shopeasy-sales-analysis">View code</a></footer>
+</main>
+</body>
+</html>

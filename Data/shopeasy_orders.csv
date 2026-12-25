@@ -1,0 +1,64 @@
+Order_ID,Order_Date,Customer_Name,City,Product,Category,Quantity,Unit_Price,Discount,Payment_Mode,Status
+1001,04-01-2026,M Soni,ahmedabad,Mobile,Electronics,1,15000,15,Card,Completed
+1002,02-01-2026,I Vyas,ahmedabad,T-Shirt,Clothing,1,800,10,COD,Completed
+1003,03-01-2026,P Amin,Surat ,Mixer,household,2,3500,0,Card,Completed
+1004,07-01-2026,F Trivedi,surat,Jeans,CLOTHING,4,1500,10,Card,Completed
+1005,09-01-2026,D Joshi,Surat,Headphones,Electronics,5,3000,15,UPI,Completed
+1006,09-01-2026,,ahmedabad,Chair,Furniture,5,5000,10,Card,Completed
+1007,13-01-2026,M Soni,SURAT,Mobile,electronics,2,15000,0,COD,Completed
+1008,10-01-2026,H Modi,Surat,Jeans,Clothing,4,1500,,UPI,Cancelled
+1009,15-01-2026,C Mehta,rajkot ,Jeans,Clothing,1,1500,15,COD,Completed
+1010,22-01-2026,A Shah,Ahmedabad ,Mixer,household,1,3500,10,UPI,Completed
+1011,20-01-2026,C Mehta,ahmedabad,Sofa,Furniture,1,20000,5,UPI,Completed
+1012,22-01-2026,H Modi,SURAT,Jeans,CLOTHING,4,1500,10,COD,Completed
+1013,25-01-2026,F Trivedi,Vadodara,Mixer,household,1,3500,5,,Cancelled
+1014,26-01-2026,L Pandya,ahmedabad,T-Shirt,Clothing,3,800,15,Card,Completed
+1015,27-01-2026,P Amin,Ahmedabad ,Headphones,Electronics,2,3000,0,UPI,Completed
+1016,03-02-2026,M Soni,Ahmedabad ,Chair,furniture ,2,5000,0,Card,Completed
+1017,04-02-2026,O Bhatt,SURAT,Mixer,household,1,3500,0,COD,Completed
+1018,03-02-2026,J Thakkar,Ahmedabad ,T-Shirt,Clothing,2,800,10,Card,Cancelled
+1019,09-02-2026,M Soni,Ahmedabad,Headphones,Electronics,5,3000,0,Card,Completed
+1020,13-02-2026,K Gandhi,Surat,Table,Furniture,4,8000,10,Card,Completed
+1021,08-02-2026,I Vyas,Ahmedabad ,Table,Furniture,5,8000,0,COD,Completed
+1022,17-02-2026,F Trivedi,vadodara,T-Shirt,CLOTHING,2,800,5,COD,Completed
+1023,14-02-2026,A Shah,Vadodara,Sofa,Furniture,1,20000,10,Card,Completed
+1024,17-02-2026,E Desai,Ahmedabad,Jeans,Clothing,5,1500,,UPI,Completed
+1025,15-02-2026,L Pandya,Surat,Table,Furniture,2,8000,15,COD,Completed
+1026,19-02-2026,G Parekh,vadodara,Jeans,CLOTHING,4,1500,15,UPI,Completed
+1027,25-02-2026,D Joshi,Vadodara,Headphones,electronics,3,3000,10,NetBanking,Completed
+1028,25-02-2026,A Shah,Vadodara,T-Shirt,Clothing,4,800,15,COD,Completed
+1029,27-02-2026,D Joshi,Ahmedabad ,T-Shirt,CLOTHING,5,800,15,COD,Completed
+1030,26-02-2026,,Surat ,Headphones,electronics,3,3000,5,Card,Completed
+1031,01-03-2026,H Modi,Surat ,Jeans,CLOTHING,3,1500,0,UPI,Completed
+1032,04-03-2026,L Pandya,Surat ,Mixer,Household,2,3500,0,COD,Completed
+1033,08-03-2026,I Vyas,surat,Sofa,furniture ,2,20000,5,COD,Completed
+1034,08-03-2026,C Mehta,surat,Laptop,Electronics,2,45000,0,,Completed
+1035,08-03-2026,E Desai,SURAT,Jeans,CLOTHING,2,1500,5,Card,Completed
+1036,12-03-2026,C Mehta,ahmedabad,Table,Furniture,3,8000,0,NetBanking,Completed
+1037,12-03-2026,O Bhatt,Ahmedabad ,Chair,furniture ,5,5000,5,Card,Completed
+1038,17-03-2026,F Trivedi,surat,Chair,Furniture,2,5000,15,COD,Completed
+1039,19-03-2026,C Mehta,vadodara,T-Shirt,Clothing,1,800,5,COD,Completed
+1040,17-03-2026,P Amin,Surat ,Chair,Furniture,3,5000,0,COD,Completed
+1041,19-03-2026,H Modi,Ahmedabad ,Jeans,Clothing,4,1500,0,NetBanking,Completed
+1042,18-03-2026,O Bhatt,Surat,Headphones,electronics,2,3000,,NetBanking,Completed
+1043,19-03-2026,P Amin,rajkot ,Chair,furniture ,3,5000,15,COD,Completed
+1044,22-03-2026,L Pandya,Surat ,T-Shirt,Clothing,1,800,10,COD,Completed
+1045,28-03-2026,C Mehta,SURAT,Headphones,electronics,2,3000,0,Card,Cancelled
+1046,01-04-2026,N Dave,vadodara,Mobile,Electronics,1,15000,0,NetBanking,Cancelled
+1047,04-04-2026,A Shah,vadodara,T-Shirt,CLOTHING,1,800,10,UPI,Completed
+1048,05-04-2026,M Soni,Surat,T-Shirt,CLOTHING,2,800,0,UPI,Completed
+1049,09-04-2026,O Bhatt,Surat,Jeans,Clothing,4,1500,0,UPI,Completed
+1050,07-04-2026,H Modi,Vadodara,T-Shirt,CLOTHING,5,800,5,UPI,Completed
+1051,11-04-2026,E Desai,surat,Sofa,Furniture,1,20000,5,Card,Completed
+1052,14-04-2026,E Desai,Ahmedabad,Chair,Furniture,1,5000,10,Card,Completed
+1053,10-04-2026,F Trivedi,surat,T-Shirt,CLOTHING,1,800,10,COD,Completed
+1054,15-04-2026,E Desai,ahmedabad,Mobile,Electronics,2,15000,15,Card,Completed
+1055,16-04-2026,P Amin,ahmedabad,Cookware,household,4,2500,5,COD,Completed
+1056,21-04-2026,J Thakkar,Vadodara,Mixer,Household,5,3500,5,UPI,Completed
+1057,25-04-2026,N Dave,Vadodara,Cookware,Household,3,2500,15,Card,Completed
+1058,24-04-2026,O Bhatt,Surat ,Headphones,Electronics,1,3000,10,UPI,Completed
+1059,25-04-2026,K Gandhi,ahmedabad,Mixer,household,1,3500,0,UPI,Completed
+1060,28-04-2026,C Mehta,surat,Jeans,Clothing,4,1500,10,COD,Completed
+1005,09-01-2026,D Joshi,Surat,Headphones,Electronics,5,3000,15,UPI,Completed
+1020,13-02-2026,K Gandhi,Surat,Table,Furniture,4,8000,10,Card,Completed
+1038,17-03-2026,F Trivedi,surat,Chair,Furniture,2,5000,15,COD,Completed

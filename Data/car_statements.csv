@@ -1,0 +1,10 @@
+Stmt_ID,Statement,CAR_Part
+C1,We calculated revenue orders average order value and profit margin,
+C2,{TOP_CITY} generated {TOP_CITY_PCT} of the total revenue,
+C3,{TOP_CAT} was the top category with {TOP_CAT_PCT} of the revenue,
+C4,The analysis covered completed orders from January to April 2026,
+C5,Revenue changed by {APR_GROWTH} in April compared with March,
+C6,Management wanted to know which cities and categories drive revenue,
+C7,We analysed revenue by city category product and month and built four charts,
+C8,ShopEasy noticed inconsistent sales across cities and months,
+C9,We cleaned the order data by removing duplicates and fixing city and category names,
